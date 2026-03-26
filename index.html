@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janhvi Pandya — Data Science & Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particle Canvas Background -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="nav-brand">
+    <span class="nav-logo">&lt;JP/&gt;</span>
+  </div>
+  <div class="nav-links">
+    <a href="#hero" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+  <a href="#hero" class="mobile-link">Home</a>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- ==================== HERO ==================== -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge animate-in">DATA SCIENCE &middot; MACHINE LEARNING &middot; ANALYTICS</div>
+    <h1 class="hero-title animate-in">
+      Hi, I'm <span class="gradient-text">Janhvi Pandya</span>
+    </h1>
+    <div class="hero-typed-wrapper animate-in">
+      <span class="typed-prefix">I build </span>
+      <span id="typed-text" class="typed-text"></span>
+      <span class="typed-cursor">|</span>
+    </div>
+    <p class="hero-subtitle animate-in">
+      Fourth-year Computer Science student at UVic specializing in machine learning,
+      statistical modeling, and turning complex data into actionable insights.
+    </p>
+    <div class="hero-cta animate-in">
+      <a href="#projects" class="btn btn-primary">
+        <i class="fas fa-rocket"></i> View My Work
+      </a>
+      <a href="#contact" class="btn btn-outline">
+        <i class="fas fa-paper-plane"></i> Get In Touch
+      </a>
+    </div>
+    <div class="hero-stats animate-in">
+      <div class="stat-item">
+        <span class="stat-number" data-target="6">0</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">ML Models</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Tools & Languages</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="mouse">
+      <div class="mouse-wheel"></div>
+    </div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">
+      <span class="section-number">01.</span> About Me
+    </h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a fourth-year <strong>Computer Science</strong> student at the <strong>University of Victoria</strong>,
+          focused on <span class="highlight">machine learning</span>, <span class="highlight">data science</span>,
+          and <span class="highlight">analytics</span>. I love working at the intersection of statistical modeling
+          and real-world problem solving.
+        </p>
+        <p>
+          From forecasting <strong>BC's allied health workforce supply</strong> using linear regression in R, to
+          building <strong>ensemble ML pipelines</strong> that achieve R&sup2; &asymp; 0.91, I focus on delivering
+          end-to-end analytical solutions — from raw data to deployed dashboards and written reports with
+          actionable recommendations.
+        </p>
+        <p>
+          I'm especially drawn to roles where data drives decisions: <strong>health analytics</strong>,
+          <strong>government policy</strong>, <strong>business intelligence</strong>, and
+          <strong>applied ML</strong>. I bring not just technical skills, but the ability to
+          communicate findings clearly to stakeholders.
+        </p>
+      </div>
+      <div class="about-details reveal">
+        <div class="detail-card">
+          <div class="detail-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <h4>Education</h4>
+            <p>BSc Computer Science, UVic</p>
+            <span class="detail-sub">Expected Graduation 2026</span>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Victoria, British Columbia</p>
+            <span class="detail-sub">Open to relocation</span>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon"><i class="fas fa-crosshairs"></i></div>
+          <div>
+            <h4>Focus</h4>
+            <p>ML, Data Science, Analytics</p>
+            <span class="detail-sub">Forecasting &middot; Policy &middot; BI</span>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon"><i class="fas fa-download"></i></div>
+          <div>
+            <h4>Resume</h4>
+            <a href="mailto:janhvipandya@uvic.ca" class="detail-link">Request via email &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SKILLS ==================== -->
+<section id="skills" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title reveal">
+      <span class="section-number">02.</span> Skills & Tools
+    </h2>
+    <div class="skills-visualization">
+      <!-- Skill Orbit -->
+      <div class="skill-orbit reveal">
+        <div class="orbit-center">
+          <span>Core<br>Stack</span>
+        </div>
+        <div class="orbit-ring orbit-ring-1">
+          <div class="orbit-item" style="--angle: 0deg;" data-tooltip="Python">
+            <i class="fab fa-python"></i>
+          </div>
+          <div class="orbit-item" style="--angle: 72deg;" data-tooltip="R">
+            <i class="fab fa-r-project"></i>
+          </div>
+          <div class="orbit-item" style="--angle: 144deg;" data-tooltip="SQL">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="orbit-item" style="--angle: 216deg;" data-tooltip="Git">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <div class="orbit-item" style="--angle: 288deg;" data-tooltip="C#">
+            <i class="fas fa-code"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Categories -->
+      <div class="skill-categories">
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <i class="fas fa-brain"></i>
+            <h3>Machine Learning</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">scikit-learn</span>
+            <span class="skill-tag" data-level="90">XGBoost</span>
+            <span class="skill-tag" data-level="90">Random Forest</span>
+            <span class="skill-tag" data-level="85">Classification</span>
+            <span class="skill-tag" data-level="85">Regression</span>
+            <span class="skill-tag" data-level="80">Clustering</span>
+            <span class="skill-tag" data-level="85">PCA</span>
+            <span class="skill-tag" data-level="80">Neural Networks</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <i class="fas fa-table"></i>
+            <h3>Data & Analytics</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">pandas</span>
+            <span class="skill-tag" data-level="90">NumPy</span>
+            <span class="skill-tag" data-level="90">tidyverse</span>
+            <span class="skill-tag" data-level="85">ETL Pipelines</span>
+            <span class="skill-tag" data-level="85">EDA</span>
+            <span class="skill-tag" data-level="80">Data Imputation</span>
+            <span class="skill-tag" data-level="85">Feature Engineering</span>
+            <span class="skill-tag" data-level="80">SQLAlchemy</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Visualization & BI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">ggplot2</span>
+            <span class="skill-tag" data-level="85">Power BI</span>
+            <span class="skill-tag" data-level="85">Matplotlib</span>
+            <span class="skill-tag" data-level="80">Shiny</span>
+            <span class="skill-tag" data-level="85">Streamlit</span>
+            <span class="skill-tag" data-level="80">Excel</span>
+            <span class="skill-tag" data-level="75">Quarto</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <i class="fas fa-chart-line"></i>
+            <h3>Statistical Methods</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Linear Regression</span>
+            <span class="skill-tag" data-level="85">Cross-Validation</span>
+            <span class="skill-tag" data-level="80">Welch's t-test</span>
+            <span class="skill-tag" data-level="85">Prediction Intervals</span>
+            <span class="skill-tag" data-level="85">Forecasting</span>
+            <span class="skill-tag" data-level="80">Model Evaluation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROJECTS ==================== -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">
+      <span class="section-number">03.</span> Featured Projects
+    </h2>
+
+    <!-- Project 1: BC Allied Health (Featured) -->
+    <div class="project-featured reveal">
+      <div class="project-featured-visual">
+        <div class="project-mockup">
+          <div class="mockup-header">
+            <span class="mockup-dot red"></span>
+            <span class="mockup-dot yellow"></span>
+            <span class="mockup-dot green"></span>
+            <span class="mockup-title">BC Allied Health Workforce Dashboard</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mini-chart">
+              <div class="chart-bar" style="--height: 40%; --delay: 0s;"></div>
+              <div class="chart-bar" style="--height: 55%; --delay: 0.1s;"></div>
+              <div class="chart-bar" style="--height: 70%; --delay: 0.2s;"></div>
+              <div class="chart-bar" style="--height: 60%; --delay: 0.3s;"></div>
+              <div class="chart-bar" style="--height: 85%; --delay: 0.4s;"></div>
+              <div class="chart-bar" style="--height: 75%; --delay: 0.5s;"></div>
+              <div class="chart-bar" style="--height: 90%; --delay: 0.6s;"></div>
+              <div class="chart-bar forecast" style="--height: 95%; --delay: 0.7s;"></div>
+            </div>
+            <div class="mini-stats">
+              <div class="mini-stat"><span>8</span> Professions</div>
+              <div class="mini-stat"><span>5</span> Health Authorities</div>
+              <div class="mini-stat"><span>15</span> Years</div>
+              <div class="mini-stat"><span>95%</span> Pred. Interval</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-featured-info">
+        <span class="project-label">Featured Project</span>
+        <h3>BC Allied Health Workforce Forecasting</h3>
+        <div class="project-description">
+          <p>
+            End-to-end R analysis of allied health workforce trends across BC's 5 Health Authorities.
+            Built linear regression models per profession to forecast supply through 2028, identified
+            regional shortage areas via vacancy heatmaps, and validated post-COVID impacts with Welch's t-tests.
+          </p>
+          <p>
+            Deployed as an <strong>interactive Shiny dashboard</strong> and a full
+            <strong>Quarto research report</strong> with policy recommendations.
+          </p>
+        </div>
+        <div class="project-tech">
+          <span>R</span><span>tidyverse</span><span>ggplot2</span><span>Shiny</span>
+          <span>Quarto</span><span>Linear Regression</span><span>Welch's t-test</span>
+        </div>
+        <div class="project-links">
+          <a href="https://janhvi-pandya.shinyapps.io/bc-allied-health-forecast/" target="_blank" class="project-link">
+            <i class="fas fa-external-link-alt"></i> Live Dashboard
+          </a>
+          <a href="https://janhvi-pandya.github.io/bc-allied-health-forecast/" target="_blank" class="project-link">
+            <i class="fas fa-file-alt"></i> Report
+          </a>
+          <a href="https://github.com/Janhvi-Pandya/bc-allied-health-forecast" target="_blank" class="project-link">
+            <i class="fab fa-github"></i> Code
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Other Projects Grid -->
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="card-header">
+          <i class="fas fa-folder-open card-icon"></i>
+          <div class="card-links">
+            <a href="https://github.com/Janhvi-Pandya" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Sales Forecasting & ML Deployment</h3>
+        <p>End-to-end ML pipeline with XGBoost and Random Forest achieving R&sup2; &asymp; 0.91.
+           Deployed via Streamlit with Power BI dashboards for predicted vs. actual analysis.</p>
+        <div class="card-tech">
+          <span>Python</span><span>XGBoost</span><span>Streamlit</span><span>Power BI</span>
+        </div>
+        <div class="card-metric">
+          <span class="metric-value">R&sup2; = 0.91</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-header">
+          <i class="fas fa-folder-open card-icon"></i>
+          <div class="card-links">
+            <a href="https://github.com/Janhvi-Pandya" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Music Genre Classification</h3>
+        <p>Trained Random Forest, KNN, and neural network classifiers on Spotify audio data.
+           Achieved 97.9% binary accuracy with PCA pipelines and GitHub Actions CI/CD.</p>
+        <div class="card-tech">
+          <span>Python</span><span>scikit-learn</span><span>GitHub Actions</span><span>PCA</span>
+        </div>
+        <div class="card-metric">
+          <span class="metric-value">97.9% Accuracy</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-header">
+          <i class="fas fa-folder-open card-icon"></i>
+          <div class="card-links">
+            <a href="https://github.com/Janhvi-Pandya" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Municipal Utility Revenue Forecasting</h3>
+        <p>Designed data transformation pipelines for 25,000+ utility billing records.
+           Built FORECAST.ETS time-series models evaluated with MAPE for revenue prediction.</p>
+        <div class="card-tech">
+          <span>Excel</span><span>Power Query</span><span>FORECAST.ETS</span><span>MAPE</span>
+        </div>
+        <div class="card-metric">
+          <span class="metric-value">25K+ Records</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-header">
+          <i class="fas fa-folder-open card-icon"></i>
+          <div class="card-links">
+            <a href="https://github.com/Janhvi-Pandya" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>EduConnect Database System</h3>
+        <p>Python-MySQL backend with authentication, role-based access control, full CRUD functionality,
+           and automated database setup scripts.</p>
+        <div class="card-tech">
+          <span>Python</span><span>MySQL</span><span>CRUD</span><span>Auth</span>
+        </div>
+        <div class="card-metric">
+          <span class="metric-value">Full-Stack DB</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== EXPERIENCE ==================== -->
+<section id="experience" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title reveal">
+      <span class="section-number">04.</span> Experience & Education
+    </h2>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">March 2026</div>
+          <h3>Data Science Job Simulation</h3>
+          <span class="timeline-company">BCG (via Forage)</span>
+          <ul>
+            <li>Completed customer churn analysis, identifying key client data and outlining ML investigation approach</li>
+            <li>Performed EDA and preprocessing using Python (Pandas, NumPy) with trend visualizations</li>
+            <li>Engineered and optimized a Random Forest model achieving 50% recall in predicting churn</li>
+            <li>Delivered executive summary with actionable insights for data-driven decision-making</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2024</div>
+          <h3>Team Lead — Renewable Energy Prototype</h3>
+          <span class="timeline-company">WEST &times; Schneider Electric</span>
+          <ul>
+            <li>Led a 4-person cross-functional team to design and deliver a renewable energy prototype</li>
+            <li>Coordinated tasks, collaborated with industry mentors, and presented outcomes to stakeholders</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker education"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2022 &ndash; 2026</div>
+          <h3>BSc Computer Science</h3>
+          <span class="timeline-company">University of Victoria</span>
+          <ul>
+            <li>Focus: Machine Learning, Data Science, Analytics</li>
+            <li>Applied coursework in AI, Data Mining (SVMs, Neural Networks, Clustering, Bayesian Inference)</li>
+            <li>Software Requirements Engineering — Agile team, Figma prototyping</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2022 &ndash; 2023</div>
+          <h3>Project Leader — Phi Theta Kappa Honors in Action</h3>
+          <span class="timeline-company">Middlesex County College</span>
+          <ul>
+            <li>Led a student wellness initiative, expanding team participation from 6 to 14 students</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">
+      <span class="section-number">05.</span> Let's Connect
+    </h2>
+    <div class="contact-content reveal">
+      <p class="contact-text">
+        I'm currently looking for <strong>data science</strong>, <strong>analytics</strong>, and
+        <strong>ML engineering</strong> opportunities. Whether you have a role in mind or just want to chat
+        about data — my inbox is always open.
+      </p>
+      <a href="mailto:janhvipandya@uvic.ca" class="btn btn-primary btn-large">
+        <i class="fas fa-envelope"></i> Say Hello
+      </a>
+      <div class="contact-socials">
+        <a href="https://github.com/Janhvi-Pandya" target="_blank" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/janhvi-pandya" target="_blank" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:janhvipandya@uvic.ca" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Built by Janhvi Pandya &middot; 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
